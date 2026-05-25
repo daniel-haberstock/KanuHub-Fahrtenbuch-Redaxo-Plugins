@@ -1,0 +1,28 @@
+package: kanuhub_news
+version: '1.1.0'
+author: KanuHub
+supportpage: https://github.com/daniel-haberstock/KanuHub-Fahrtenbuch-Redaxo-Plugins
+supportedRedaxo: '>=5.15'
+page:
+    title: News
+    icon: rex-icon fa-newspaper-o
+    subpages:
+        list:
+            title: Übersicht
+            icon: rex-icon fa-list
+        edit:
+            title: Anlegen / Bearbeiten
+            icon: rex-icon fa-pencil
+            hidden: true
+        settings:
+            title: Einstellungen
+            icon: rex-icon fa-cog
+            itemClass: pull-right
+        docs:
+            title: Doku
+            icon: rex-icon fa-book
+            itemClass: pull-right
+default_config:
+    items_per_page: '10'
+    news_article_id: '0'
+    url_mode: 'slug'

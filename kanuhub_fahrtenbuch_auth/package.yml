@@ -1,0 +1,13 @@
+package: kanuhub_fahrtenbuch_auth
+version: '1.0.0'
+author: KanuHub
+supportpage: https://github.com/daniel-haberstock/KanuHub-Fahrtenbuch-Redaxo-Plugins
+
+page:
+    title: 'Fahrtenbuch Auth API'
+    perm: kanuhub_fahrtenbuch_auth[]
+
+requires:
+    redaxo: ^5.12
+    php:
+        version: '>=7.4'

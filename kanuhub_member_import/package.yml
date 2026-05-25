@@ -1,0 +1,15 @@
+package: kanuhub_member_import
+version: '1.0.0'
+author: KanuHub
+supportpage: https://github.com/daniel-haberstock/KanuHub-Fahrtenbuch-Redaxo-Plugins
+
+page:
+    title: 'Mitglieder-Import'
+    icon: rex-icon fa-upload
+    subpages:
+        import:
+            title: 'Neuer Import'
+            icon: rex-icon fa-upload
+        log:
+            title: 'Protokoll'
+            icon: rex-icon fa-list

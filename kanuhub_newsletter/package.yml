@@ -1,0 +1,26 @@
+package: kanuhub_newsletter
+version: '1.0.0'
+author: KanuHub
+supportpage: https://github.com/daniel-haberstock/KanuHub-Fahrtenbuch-Redaxo-Plugins
+supportedRedaxo: '>=5.15'
+requires:
+    packages:
+        cronjob: '>=2.0'
+page:
+    title: Newsletter
+    icon: rex-icon fa-envelope
+    subpages:
+        newsletters:
+            title: Newsletter
+            icon: rex-icon fa-list
+        queue:
+            title: Warteschlange
+            icon: rex-icon fa-clock-o
+        stats:
+            title: Statistiken
+            icon: rex-icon fa-bar-chart
+        settings:
+            title: Einstellungen
+            icon: rex-icon fa-cog
+cronjob_types:
+    - NewsletterCronjob
